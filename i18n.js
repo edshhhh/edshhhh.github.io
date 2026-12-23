@@ -5,7 +5,7 @@
     "Услуги": "Services",
     "Обо мне": "About",
     "Контакты": "Contacts",
-    "AI-кампании, AI-модели, предметка и дизайн веб-креативов, брендинг и этикетки. Без стоков и нейропластика: свет, композиция и идея в каждом кадре.": "AI campaigns, AI models, product visuals, web creative design, branding and labels. No stock, no AI plastic: light, composition and an idea in every frame.",
+    "AI-кампании, AI-модели, предметка, дизайн веб-креативов и брендинг. Без стоков и нейропластика: свет, композиция и идея в каждом кадре.": "AI campaigns, AI models, product visuals, web creative design and branding. No stock, no AI plastic: light, composition and an idea in every frame.",
     "портфолио": "selected works",
     "Кампании": "Campaigns",
     "предметка, бренды": "product, brands",
