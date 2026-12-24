@@ -13,6 +13,7 @@
     "съёмка": "shoots",
     "дизайн и AI-визуал": "design & AI visuals",
     "AI-кампания · 2026": "AI campaign · 2026",
+    "AI-кампания белья · 2026": "AI lingerie campaign · 2026",
     "смотреть кейс": "view case",
     "AI-кампейны, fashion-контент и айдентика. Каждый проект: от идеи и мудборда до финальной генерации и монтажа.": "AI campaigns, fashion content and identity. Every project goes from idea and moodboard to the final generation and edit.",
     "Традиционная японская эстетика и fashion в реалистичной подаче: кадры, которые невозможно снять в реальной жизни. Генерации, видео-рил и монтаж с музыкой.": "Traditional Japanese aesthetics meet fashion in a realistic look: frames that are impossible to shoot in real life. Generations, a video reel and an edit to music.",

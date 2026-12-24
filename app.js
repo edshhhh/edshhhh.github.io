@@ -21,35 +21,22 @@
   setTimeout(() => document.querySelectorAll('.reveal, .mask').forEach(el => el.classList.add('in')), 3500);
 
 
-  // reel: grows while scrolling, sound toggle
-  const reel = document.querySelector('.reel'), frame = document.querySelector('.reel__frame'), vid = document.querySelector('.reel__video');
-  const btn = document.querySelector('.reel__sound');
-  if (reel && frame) {
+  // reels: grow while scrolling, play when visible, sound toggle
+  document.querySelectorAll('.reel').forEach(reel => {
+    const frame = reel.querySelector('.reel__frame'), vid = reel.querySelector('.reel__video'), btn = reel.querySelector('.reel__sound');
+    if (!frame || !vid) return;
     const upd = () => {
       const r = reel.getBoundingClientRect(), span = r.height - innerHeight;
       const p = Math.min(1, Math.max(0, -r.top / (span * .7)));
       frame.style.setProperty('--s', (.62 + .38 * p).toFixed(3));
     };
     addEventListener('scroll', () => requestAnimationFrame(upd), { passive: true }); upd();
-    const vo = new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? vid.play().catch(()=>{}) : vid.pause()), { threshold: .1 });
-    vo.observe(vid);
-  }
-  btn?.addEventListener('click', () => {
-    vid.muted = !vid.muted;
-    if (!vid.muted) vid.play().catch(()=>{});
-    btn.setAttribute('aria-pressed', String(!vid.muted));
-    btn.querySelector('b').textContent = vid.muted ? 'play with sound' : 'sound off';
-  });
-
-  // case videos: play when visible, sound toggle
-  document.querySelectorAll('.fav__vid').forEach(v => {
-    new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? v.play().catch(()=>{}) : v.pause()), { threshold: .25 }).observe(v);
-    const b = v.parentElement.querySelector('.vsound');
-    b?.addEventListener('click', () => {
-      v.muted = !v.muted;
-      if (!v.muted) v.play().catch(()=>{});
-      b.setAttribute('aria-pressed', String(!v.muted));
-      b.querySelector('b').textContent = v.muted ? 'play with sound' : 'sound off';
+    new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? vid.play().catch(()=>{}) : vid.pause()), { threshold: .1 }).observe(vid);
+    btn?.addEventListener('click', () => {
+      vid.muted = !vid.muted;
+      if (!vid.muted) vid.play().catch(()=>{});
+      btn.setAttribute('aria-pressed', String(!vid.muted));
+      btn.querySelector('b').textContent = vid.muted ? 'play with sound' : 'sound off';
     });
   });
 
