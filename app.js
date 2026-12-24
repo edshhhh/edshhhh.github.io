@@ -41,6 +41,18 @@
     btn.querySelector('b').textContent = vid.muted ? 'play with sound' : 'sound off';
   });
 
+  // case videos: play when visible, sound toggle
+  document.querySelectorAll('.fav__vid').forEach(v => {
+    new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? v.play().catch(()=>{}) : v.pause()), { threshold: .25 }).observe(v);
+    const b = v.parentElement.querySelector('.vsound');
+    b?.addEventListener('click', () => {
+      v.muted = !v.muted;
+      if (!v.muted) v.play().catch(()=>{});
+      b.setAttribute('aria-pressed', String(!v.muted));
+      b.querySelector('b').textContent = v.muted ? 'play with sound' : 'sound off';
+    });
+  });
+
   // mobile menu
   const mb = document.querySelector('.nav__btn'), mm = document.querySelector('.mm');
   if (mb && mm) {
