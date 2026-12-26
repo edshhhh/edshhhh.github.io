@@ -32,6 +32,9 @@
     };
     addEventListener('scroll', () => requestAnimationFrame(upd), { passive: true }); upd();
     new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? vid.play().catch(()=>{}) : vid.pause()), { threshold: .1 }).observe(vid);
+    // fallback: if the phone blocked autoplay (low power mode), start on first tap
+    frame.addEventListener('click', () => { if (vid.paused) vid.play().catch(()=>{}); });
+    addEventListener('touchstart', () => { if (vid.paused && reel.getBoundingClientRect().top < innerHeight) vid.play().catch(()=>{}); }, { passive: true, once: true });
     btn?.addEventListener('click', () => {
       vid.muted = !vid.muted;
       if (!vid.muted) vid.play().catch(()=>{});
