@@ -166,3 +166,14 @@ section,#services{scroll-margin-top:0}
 .links b{font-size:min(9.4vw,50px)}
 .links span{font-size:14px;text-align:right;white-space:nowrap}
 .contacts__big{font-size:27.5vw;margin-top:26vw}
+
+/* 08 silver */
+.fav .c8{padding:72px var(--pad);display:flex;flex-direction:column}
+.fav .c8 .top{display:contents}
+.fav .c8 .lead{order:1;margin:0 calc(-1*var(--pad))}
+.fav .c8 .big{order:2;font-size:30vw;margin:-.36em -.04em 0 0}
+.fav .c8 .row{order:3;width:auto;margin:10px 0 0;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+.fav .c8 .row .ph:nth-child(2){margin-top:14vw}
+.fav .c8 .row .ph:nth-child(3){grid-column:1/-1;width:62vw;margin:0 calc(-1*var(--pad)) 0 auto}
+.fav .c8 .note{order:4;position:static;display:block;margin-top:24px;font-size:9vw}
+.fav .c8 .copy{order:5;padding:0;margin-top:32px;max-width:none}

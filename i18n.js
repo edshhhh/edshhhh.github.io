@@ -18,6 +18,8 @@
     "AI-кампейны, fashion-контент и айдентика. Каждый проект: от идеи и мудборда до финальной генерации и монтажа.": "AI campaigns, fashion content and identity. Every project goes from idea and moodboard to the final generation and edit.",
     "Традиционная японская эстетика и fashion в реалистичной подаче: кадры, которые невозможно снять в реальной жизни. Генерации, видео-рил и монтаж с музыкой.": "Traditional Japanese aesthetics meet fashion in a realistic look: frames that are impossible to shoot in real life. Generations, a video reel and an edit to music.",
     "смотреть проект ↗︎": "view project ↗︎",
+    "AI-кампания украшений.": "AI jewelry campaign.",
+    "Настоящее здесь только серебро Alan Crocetti: девушки, звери, макияж и свет созданы в AI. Сырая fashion-эстетика и одна жёсткая вспышка.": "Only the Alan Crocetti silver is real: the girls, the animals, the make-up and the light were created with AI. Raw fashion and one hard flash.",
     "Ретро-бельё в эстетике советского шика. Ангельские крылья, плёночный свет и котик в главной роли. Весь кампейн собран в нейросетях, имея всего по одному референсу на каждое из двух изделий.": "Retro lingerie in Soviet-chic aesthetics. Angel wings, film light and a kitten in the lead role. The whole campaign was built with AI from just one reference for each of the two pieces.",
     "AI-контент для пижам.": "AI content for pyjamas.",
     "Сатин, бигуди, утро в гардеробной. Лайфстайл- и инстаграмная съёмка бренда без студии и моделей.": "Satin, rollers, a morning in the dressing room. A lifestyle and Instagram shoot for the brand, with no studio and no models.",
